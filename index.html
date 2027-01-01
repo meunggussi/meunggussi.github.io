@@ -101,7 +101,7 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <body>
 <main class="wrap">
   <header class="head">
-    <p class="updated">UPDATED 2027.01.01</p>
+    <p class="updated">UPDATED 2027.01.02</p>
     <h1>공공기관·지자체 퀴즈·설문</h1>
     <p class="summary">진행 중 <span id="active-count">0</span>건 · 마감 지난 건 자동 제외 · 빠른 마감순</p>
   </header>
@@ -120,26 +120,28 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 (function () {
   var EVENTS = [
     {
-      id: 1,
-      title: '재정경제부 양극화 완화 정책제안 공모 (설문)',
-      prize: '문화상품권 2만원 200명',
-      deadline: '2027-01-01',
-      note: '0시 조기 종료 가능',
-      url: 'https://modu.go.kr/front/board/boardContentsView.do?menu_id=313&board_id=63&contents_id=35ab89499e41484480748eb302160865'
-    },
-    {
-      id: 2,
-      title: '한림대학교의료원 2027 새해맞이 건강습관 빙고 댓글 이벤트',
-      prize: '메가MGC커피 아이스 아메리카노 50명',
-      deadline: '2027-01-01',
-      url: 'https://www.instagram.com/p/DhFKxzuifkK/'
-    },
-    {
       id: 3,
       title: '국가교육위원회 학생·청소년 참여패널 모집 소문내기 이벤트',
       prize: '네이버페이 포인트 1만원권 20명',
       deadline: '2027-01-03',
       url: 'https://www.instagram.com/p/DhMVmV9kuLp/'
+    },
+    {
+      id: 21,
+      title: '대구광역시 금주의 퀴즈 제385회',
+      prize: '모바일 상품권 5,000원 10명',
+      deadline: '2027-01-03',
+      answer: '패스',
+      isNew: true,
+      url: 'https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385'
+    },
+    {
+      id: 22,
+      title: '인천교통공사 2026 Highlights Report 의견 조사',
+      prize: '스타벅스 1만원권 10명',
+      deadline: '2027-01-03',
+      isNew: true,
+      url: 'https://form.naver.com/response/3MpgPjaaFIb'
     },
     {
       id: 4,
@@ -203,7 +205,6 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
       title: '행정안전부 2026년 지방자치단체 혁신 우수사례 투표',
       prize: '기계식 키보드 4명 · 치킨 교환권 50명 · 커피 교환권 400명',
       deadline: '2027-01-10',
-      isNew: true,
       url: 'https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=a7461c3cb5404153a79dc5da60a20b8b'
     },
     {
@@ -235,6 +236,24 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
       url: 'https://suma.suwon.go.kr/news/press_view.do?lang=ko&press_idx=687'
     },
     {
+      id: 23,
+      title: '성북구 《성북소리》 1월호 독자퀴즈',
+      prize: '모바일 쿠폰 20명',
+      deadline: '2027-01-10',
+      answer: '③ 50%',
+      isNew: true,
+      url: 'https://form.naver.com/response/GH9ltBBWh5l'
+    },
+    {
+      id: 24,
+      title: '대구 북구 《행복나눔》 1월호 부키의 돋보기 퀴즈',
+      prize: '문화상품권 1만원 10명',
+      deadline: '2027-01-10',
+      answer: '① 팔달대교 일출 ② 침산정 ③ 우리 북구 공공체육시설',
+      isNew: true,
+      url: 'https://form.naver.com/response/CGHggrazAZM'
+    },
+    {
       id: 17,
       title: '도봉구 탄소공감마일리지 특별 이벤트 2차 신규 인증회원 추첨',
       prize: '모바일 상품권 5,000원 상당 500명',
@@ -264,6 +283,15 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
       deadlineTime: '23:30',
       answer: '심근경색 · 관상동맥우회술 · 부정맥',
       url: 'https://webzineforyou.com/contents/vol165/sub27.html'
+    },
+    {
+      id: 25,
+      title: 'KCA 《미디어 이슈&트렌드》 77호 독자 퀴즈',
+      prize: '메가MGC커피 아메리카노 100명',
+      deadline: '2027-01-31',
+      answer: 'NAB',
+      isNew: true,
+      url: 'https://form.naver.com/response/6WbAiHeF2vl'
     }
   ];
 
