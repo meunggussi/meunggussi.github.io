@@ -118,7 +118,16 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <noscript><p class="noscript">진행 중인 이벤트를 보려면 자바스크립트를 켜 주세요.</p></noscript>
 <script>
 (function () {
-  var EVENTS = [
+    var EVENTS = [
+    {
+      id: 22,
+      title: '인천교통공사 2026 Highlights Report 의견 조사',
+      prize: '스타벅스 1만원권 10명',
+      deadline: '2027-01-03',
+      deadlineTime: '23:30',
+      isNew: true,
+      url: 'https://form.naver.com/response/3MpgPjaaFIb'
+    },
     {
       id: 3,
       title: '국가교육위원회 학생·청소년 참여패널 모집 소문내기 이벤트',
@@ -136,12 +145,51 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
       url: 'https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385'
     },
     {
-      id: 22,
-      title: '인천교통공사 2026 Highlights Report 의견 조사',
-      prize: '스타벅스 1만원권 10명',
+      id: 26,
+      title: '한국잡월드 미래직업관 MV 「미래를 PLAY」 영상 댓글 이벤트',
+      prize: 'BHC 후라이드+콜라 1.25L 10명',
+      note: 'SNS 로그인 필요',
       deadline: '2027-01-03',
-      isNew: true,
-      url: 'https://form.naver.com/response/3MpgPjaaFIb'
+      badge: '추가',
+      url: 'https://form.naver.com/response/7T2c2PxVMZO'
+    },
+    {
+      id: 27,
+      title: '한국교직원공제회 카카오톡 신규 친구 추가 이벤트',
+      prize: '네이버페이 상품권 1만원권 100명',
+      note: '카카오톡 친구 추가',
+      deadline: '2027-01-03',
+      badge: '추가',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSegR7k66h_8o5rsAUCuGkqzqNqvR8x8jCByNq4649-q1mJL3g/viewform'
+    },
+    {
+      id: 28,
+      title: '한국토지주택공사(LH) 빌드업 EP.2 모듈러주택 편 감상평 댓글 이벤트',
+      prize: '네이버페이 포인트 5,000원권 20명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-03',
+      badge: '추가',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSeWVYgX6Q5dHXFRXfv0d25_UbOfuVxzLjzX1bu2HobxfuumsA/viewform'
+    },
+    {
+      id: 33,
+      title: '부산관광공사 올 겨울, 나에게 필요한 부산처방은 (비짓부산)',
+      prize: '부산 온기 꾸러미 150명',
+      note: '부산광역시 비짓부산',
+      deadline: '2027-01-04',
+      deadlineTime: '23:55',
+      badge: '추가',
+      url: 'https://form.naver.com/response/1I1QjQVzdER'
+    },
+    {
+      id: 29,
+      title: '안양시 AI 시민비서 오픈 기념 이벤트 (혜택한장 연계)',
+      prize: '메가MGC커피 달콤한잔 세트 모바일 쿠폰 100명',
+      note: '로그인 필요 · 혜택한장 연계',
+      deadline: '2027-01-04',
+      deadlineTime: '23:59',
+      badge: '추가',
+      url: 'https://form.naver.com/response/EYy3WzFfLS4'
     },
     {
       id: 4,
@@ -158,6 +206,33 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
       url: 'https://form.naver.com/response/KSBksrOBG4z'
     },
     {
+      id: 30,
+      title: '한국수산자원공단 수피 탁상달력 이벤트',
+      prize: '2027 수피 탁상달력 20명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-04',
+      badge: '추가',
+      url: 'https://form.naver.com/response/DG1PKAtwvFu'
+    },
+    {
+      id: 31,
+      title: '농림식품기술기획평가원 이.기.팔 영상 속 정답을 찾아라! 퀴즈',
+      prize: '스타벅스 5,000원 쿠폰 80명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-04',
+      badge: '추가',
+      url: 'https://form.naver.com/response/1BRkyYBC6nU'
+    },
+    {
+      id: 32,
+      title: '법제처 성과관리시행계획 자체평가 우수과제 선정 투표',
+      prize: '커피 기프티콘 (인원 미기재)',
+      note: '로그인 필요',
+      deadline: '2027-01-04',
+      badge: '추가',
+      url: 'https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=392&qustnr_id=07dea563445a4efeafa06395c0a6b206'
+    },
+    {
       id: 6,
       title: 'IBK기업은행 일팔케이 지원 「오늘 뭐함 EP.6」 댓글 이벤트',
       prize: '맥도날드 빅맥세트 모바일 쿠폰 5명',
@@ -172,6 +247,79 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
       url: 'https://pf.kakao.com/_nxjTxej/posts'
     },
     {
+      id: 34,
+      title: '한국교육방송공사(EBS) 해통소통 탐험대 시즌2 8회 퀴즈',
+      prize: '올리브영 모바일 상품권 5,000원권 10명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-05',
+      badge: '추가',
+      url: 'https://form.naver.com/response/9hv63BvZMmx'
+    },
+    {
+      id: 35,
+      title: '대구광역시 군위군 새해 소원 이벤트',
+      prize: '투썸플레이스 커피 모바일 교환권 30명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-05',
+      badge: '추가',
+      url: 'https://form.naver.com/response/CMywxJHGrJp'
+    },
+    {
+      id: 36,
+      title: '한국전기연구원 새해 소원 댓글 이벤트',
+      prize: '교촌치킨+콜라세트 외 1종 35명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-05',
+      badge: '추가',
+      url: 'https://form.naver.com/response/HBWqKYycLCy'
+    },
+    {
+      id: 37,
+      title: '서울특별시 엠보팅 퀴즈 이벤트 및 서비스 이용 의견 조사',
+      prize: '커피 기프티콘 500명',
+      note: '본인인증 필요',
+      deadline: '2027-01-05',
+      badge: '추가',
+      url: 'https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100157'
+    },
+    {
+      id: 38,
+      title: '서울 중구청 중구 홈페이지 만족도 설문조사',
+      prize: '투썸플레이스 커피 쿠폰 200명',
+      note: '네이버 로그인 필요',
+      deadline: '2027-01-06',
+      deadlineTime: '23:30',
+      badge: '추가',
+      url: 'https://form.naver.com/response/FIwQ758h4Yt'
+    },
+    {
+      id: 39,
+      title: '이천시보건소 한방 愛 건강 ON! 새해 건강 보물찾기',
+      prize: '2027 한방 건강달력 20명',
+      note: '로그인 필요',
+      deadline: '2027-01-06',
+      badge: '추가',
+      url: 'https://form.naver.com/response/AvP3j0ymmxy'
+    },
+    {
+      id: 40,
+      title: '식품의약품안전처 식중독 예방 영상 시청 이벤트',
+      prize: '네이버페이 1만원 모바일 상품권 100명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-06',
+      badge: '추가',
+      url: 'https://form.naver.com/response/FfmJKBEGU8M'
+    },
+    {
+      id: 41,
+      title: '외교부 2026년 하반기 적극행정 우수사례 심사',
+      prize: '모바일 상품권 20명',
+      note: '로그인 필요',
+      deadline: '2027-01-06',
+      badge: '추가',
+      url: 'https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=392&qustnr_id=cda9eebdef9443ab9b5ef472a6f14447'
+    },
+    {
       id: 8,
       title: '한국지질자원연구원(KIGAM) e-소식지·SNS 만족도 조사',
       prize: '네이버페이 1만원권 30명',
@@ -179,11 +327,31 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
       url: 'https://form.naver.com/response/FJ79E5yC8NY'
     },
     {
-      id: 9,
-      title: '고려사이버대학교 인공지능대학원 소개영상 시청 이벤트',
-      prize: '커피 쿠폰 50명',
-      deadline: '2027-01-08',
-      url: 'https://www.instagram.com/p/DhFBJq4AII4/'
+      id: 42,
+      title: '당진시 충남형 탄소중립 포인트제 앱 「탄소업슈」 다운로드 이벤트',
+      prize: '메가MGC커피 (HOT)카페라떼 1,000명 (선착순)',
+      note: '앱 설치·가입 · 선착순',
+      deadline: '2027-01-07',
+      badge: '추가',
+      url: 'https://form.naver.com/response/647qwvMOxp5'
+    },
+    {
+      id: 43,
+      title: '국토안전관리원 국정과제 이행 성과 체감도 조사',
+      prize: '1만원 상당 기프티콘 20명',
+      note: '본인인증 필요',
+      deadline: '2027-01-07',
+      badge: '추가',
+      url: 'https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000979'
+    },
+    {
+      id: 44,
+      title: '한국한의학연구원 KIOM 비전 홍보 영상 「H·E·A·L the Future!」 응원 댓글 이벤트',
+      prize: '네이버페이 5,000원권 20명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-07',
+      badge: '추가',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSfumWlMpf9phjAtlvfmLRSWkJxR1-P1aHpSe3w-i8yVSE7sig/viewform'
     },
     {
       id: 10,
@@ -194,11 +362,44 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
       url: 'https://form.naver.com/response/j36IRASjSb'
     },
     {
+      id: 9,
+      title: '고려사이버대학교 인공지능대학원 소개영상 시청 이벤트',
+      prize: '커피 쿠폰 50명',
+      deadline: '2027-01-08',
+      url: 'https://www.instagram.com/p/DhFBJq4AII4/'
+    },
+    {
       id: 11,
       title: '보건복지부 「금연구독 플러스(PLUS)」 캠페인',
       prize: 'LG 스탠바이미 2 (1명) · CGV 2인 패키지 (10명) · GS25 모바일 상품권 (30명)',
       deadline: '2027-01-08',
       url: 'https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380703&mid=a10314000000'
+    },
+    {
+      id: 45,
+      title: '한국수목원정원관리원 한수정 사보 2026 가을·겨울호 만족도 조사',
+      prize: '투썸플레이스 아메리카노 기프티콘 20명',
+      deadline: '2027-01-08',
+      badge: '추가',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform'
+    },
+    {
+      id: 46,
+      title: '한국표준과학연구원 KRISS 과학토크 사각지대 초성 퀴즈',
+      prize: '배달의민족 5,000원 기프티콘 20명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-08',
+      badge: '추가',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSfc_EhSqDsDiKFDEKPAjvkmEQGWolmFeFZWI_5EyiMEm3eKCg/viewform'
+    },
+    {
+      id: 47,
+      title: '국가과학기술연구회 NST X 김호영 투머치 연구회 1·2편 시청 인증 이벤트',
+      prize: 'CU 모바일 금액권 5,000원 30명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-08',
+      badge: '추가',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSeHFaRn5es_XipSh9Dl1E-kHEW8bIuH51ayA8DvvJSwo30U1Q/viewform'
     },
     {
       id: 12,
@@ -254,6 +455,112 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
       url: 'https://form.naver.com/response/CGHggrazAZM'
     },
     {
+      id: 48,
+      title: '충주시 상품 실은 퍼즐퀴즈 2027년 1월호',
+      prize: '충주사랑 상품권 3만원 (인원 미기재)',
+      deadline: '2027-01-10',
+      badge: '추가',
+      url: 'https://form.naver.com/response/1TTeccTgivR'
+    },
+    {
+      id: 49,
+      title: '부산광역시 강서구 강서구보 2026.12월호 퀴즈 이벤트',
+      prize: '모바일 상품권 2만원권 (인원 미기재)',
+      deadline: '2027-01-10',
+      badge: '추가',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLScQIb6UnN71x2AaC_bdk8o-SW1N5t51p1eZ_8JB7hKQ-wY2rw/viewform'
+    },
+    {
+      id: 50,
+      title: '선박해양플랜트연구소 KRISO 블로그툰 감상 후기 댓글 이벤트',
+      prize: '투썸플레이스 떠먹는 스트로베리 초콜릿 생크림+아메리카노 R 15명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-10',
+      badge: '추가',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSe2P4zl9OqaH1zfKhlSA-1B4zbKOx6tnnX1tSxwPpUlLxHL0g/viewform'
+    },
+    {
+      id: 51,
+      title: '한국벤처투자(KVIC) 만족도 조사',
+      prize: '네이버페이 포인트 3,000원 기프티콘 30명',
+      note: '로그인 필요',
+      deadline: '2027-01-10',
+      badge: '추가',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSfSFEMSjEMBnuR_Hh13ei9LgDtAY_aKMQ7zGBBTf1_DmdwSpw/viewform'
+    },
+    {
+      id: 52,
+      title: '논산시 SNS 이벤트 2027년 소원 댓글',
+      prize: '배스킨라빈스 딸기연유라떼 20명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-10',
+      badge: '추가',
+      url: 'https://form.naver.com/response/J5dFPSk8Mlr'
+    },
+    {
+      id: 53,
+      title: '한국교직원공제회 The-K 뉴스레터 제412호 퀴즈 이벤트',
+      prize: 'CU 모바일 상품권 1만원권 50명',
+      note: '로그인 필요',
+      deadline: '2027-01-10',
+      badge: '추가',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSdrzdM0KRL22OM7ui03iP6pi-DsB0HPaWtlqZUqcAsiAXTMSQ/viewform'
+    },
+    {
+      id: 54,
+      title: '군포시청 2027년 군포시 새해 소망 이벤트',
+      prize: '아이스크림 모바일 교환권 1만원권 50명',
+      note: '좋아요·팔로우+댓글 · 원문 공지 pf.kakao.com/_eDSsxb/posts',
+      deadline: '2027-01-10',
+      badge: '추가',
+      url: 'https://naver.me/GrgWaqEK'
+    },
+    {
+      id: 55,
+      title: '시흥시 2027년 기본사회 설문조사',
+      prize: '2027년 기본사회 탁상달력 300명',
+      deadline: '2027-01-15',
+      badge: '추가',
+      url: 'https://form.naver.com/response/8AvK2gRNnfR'
+    },
+    {
+      id: 56,
+      title: '질병관리청 이달의 건강소식 퀴즈 이벤트 (심뇌혈관질환)',
+      prize: '카페 기프티콘 30명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-15',
+      badge: '추가',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSf0QjKOTxscWMfBH2DB-VhvJxV41jx1WrIyTgM02_Rh-A9ymw/viewform'
+    },
+    {
+      id: 57,
+      title: '행정공제회 달라지는 행정공제회 행공이의 빈칸 퀴즈',
+      prize: '네이버페이 포인트 3,000원권 50명',
+      note: '로그인 필요',
+      deadline: '2027-01-17',
+      badge: '추가',
+      url: 'https://form.naver.com/response/JdlQjG2o2YQ'
+    },
+    {
+      id: 58,
+      title: '서울시 기후환경본부 제로서울 새해맞이 팔로우 이벤트',
+      prize: '네이버페이 1만원권 80명',
+      note: 'SNS 로그인 필요',
+      deadline: '2027-01-17',
+      badge: '추가',
+      url: 'https://form.naver.com/response/5N3JDAbvCYn'
+    },
+    {
+      id: 59,
+      title: '수원시 새빛톡톡 「27년에는 양(羊)보할게여」',
+      prize: '아웃백 3만원권 20명 · 메가커피 초코쿠키 프라페 200명',
+      note: '회원 누구나',
+      deadline: '2027-01-18',
+      deadlineTime: '23:50',
+      badge: '추가',
+      url: 'https://www.suwon.go.kr:22834/mpropose/srvy/view.do?key=2305050012&srvySn=2612290038'
+    },
+    {
       id: 17,
       title: '도봉구 탄소공감마일리지 특별 이벤트 2차 신규 인증회원 추첨',
       prize: '모바일 상품권 5,000원 상당 500명',
@@ -267,6 +574,24 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
       note: '1/21 잠실 현장 참석 필수',
       deadline: '2027-01-20',
       url: 'https://aglook.krei.re.kr/event/board/6'
+    },
+    {
+      id: 60,
+      title: '부천시사회적경제센터 부천시 사회연대경제 인식 및 정책 수요 조사 (시민용)',
+      prize: '경품 품목 공지 없음',
+      note: '로그인 필요',
+      deadline: '2027-01-22',
+      badge: '추가',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSeEXlTHi7NGrpXCujLTS61FHWpJbL-c_juJ8svOIZ2IlGiAmg/viewform'
+    },
+    {
+      id: 61,
+      title: '한국중소벤처기업유통원 TOPS 프로그램 사전신청 알림 이벤트',
+      prize: '다이소 모바일 상품권 5,000원권 320명',
+      note: '가입·로그인 필요',
+      deadline: '2027-01-23',
+      badge: '추가',
+      url: 'https://form.naver.com/response/GoBcBuQFtzc'
     },
     {
       id: 19,
@@ -321,7 +646,8 @@ a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
   function fillCard(main, ev) {
     var top = el('div', 'card-top');
     top.appendChild(el('span', 'title', ev.title));
-    if (ev.isNew) top.appendChild(el('span', 'badge', '신규'));
+    var badge = ev.badge || (ev.isNew ? '신규' : null);
+    if (badge) top.appendChild(el('span', 'badge', badge));
     top.appendChild(el('span', 'deadline', ' · ' + deadlineLabel(ev)));
     main.appendChild(top);
     main.appendChild(el('p', 'prize', ev.prize));
