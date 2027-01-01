@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>공공기관·지자체 퀴즈·설문</title>
+<meta name="description" content="공공기관·지자체 퀴즈·설문 진행 중 이벤트를 빠른 마감순으로 모아 둔 링크보드">
+<meta property="og:title" content="공공기관·지자체 퀴즈·설문">
+<meta property="og:description" content="진행 중인 공공기관·지자체 퀴즈·설문을 빠른 마감순으로 모았어요">
+<style>
+:root{
+  --bg:#ffffff;
+  --sub:#f6f7f9;
+  --line:#e9ebef;
+  --ink:#111214;
+  --muted:#7c828b;
+  --faint:#a2a7af;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+  -webkit-font-smoothing:antialiased;
+  word-break:keep-all;
+}
+.wrap{max-width:560px;margin:0 auto;padding:28px 18px 46px}
+
+.head{padding:4px 2px 18px}
+.updated{margin:0 0 10px;font-size:11px;font-weight:600;letter-spacing:.09em;color:var(--faint)}
+h1{margin:0;font-size:24px;line-height:1.28;font-weight:800;letter-spacing:-.02em}
+.summary{margin:8px 0 0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+
+.cards{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.card{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:15px 16px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:var(--bg);
+  color:inherit;
+  text-decoration:none;
+  transition:border-color .15s ease,background-color .15s ease;
+}
+a.card:hover{border-color:#cfd3d9;background:#fcfcfd}
+a.card:active{background:var(--sub)}
+a.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.card-main{flex:1 1 auto;min-width:0}
+.card-top{font-size:15.5px;line-height:1.42;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+.deadline{font-variant-numeric:tabular-nums;white-space:nowrap}
+.badge{
+  display:inline-block;
+  margin:0 2px 0 6px;
+  padding:2px 6px;
+  border-radius:999px;
+  background:var(--ink);
+  color:#fff;
+  font-size:10px;
+  font-weight:700;
+  line-height:1.35;
+  letter-spacing:.02em;
+  vertical-align:1px;
+  white-space:nowrap;
+}
+.prize{margin:4px 0 0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+.note{margin:3px 0 0;font-size:11px;line-height:1.4;color:var(--faint)}
+.answer{
+  margin:9px 0 0;
+  padding:8px 10px;
+  border-radius:8px;
+  background:var(--sub);
+  font-size:12.5px;
+  line-height:1.45;
+  font-weight:600;
+  color:#2a2e34;
+}
+.arrow{flex:0 0 auto;font-size:15px;line-height:1;color:#b3b7be}
+
+.empty{margin:0;padding:36px 0;text-align:center;font-size:13px;line-height:1.6;color:var(--muted);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.foot{margin-top:30px;padding:0 2px}
+.foot p{margin:0;font-size:11.5px;line-height:1.65;color:#8a9098}
+
+.noscript{margin:0;padding:24px 18px;text-align:center;font-size:13px;color:var(--muted)}
+[hidden]{display:none!important}
+
+@media (min-width:600px){
+  .wrap{padding:48px 20px 60px}
+  h1{font-size:28px}
+  .card{padding:18px 20px}
+  .card-top{font-size:16.5px}
+  .prize{font-size:13px}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="head">
+    <p class="updated">UPDATED 2027.01.01</p>
+    <h1>공공기관·지자체 퀴즈·설문</h1>
+    <p class="summary">진행 중 <span id="active-count">0</span>건 · 마감 지난 건 자동 제외 · 빠른 마감순</p>
+  </header>
+
+  <section aria-label="진행 중 이벤트">
+    <ul class="cards" id="cards"></ul>
+    <p class="empty" id="empty" hidden>지금 진행 중인 이벤트가 없어요.</p>
+  </section>
+
+  <footer class="foot">
+    <p>※ 마감일·경품은 기관 공지 기준이라 바뀔 수 있어요. 응모 전 링크에서 한 번만 확인해 주세요.</p>
+  </footer>
+</main>
+<noscript><p class="noscript">진행 중인 이벤트를 보려면 자바스크립트를 켜 주세요.</p></noscript>
+<script>
+(function () {
+  var EVENTS = [
+    {
+      id: 1,
+      title: '재정경제부 양극화 완화 정책제안 공모 (설문)',
+      prize: '문화상품권 2만원 200명',
+      deadline: '2027-01-01',
+      note: '0시 조기 종료 가능',
+      url: 'https://modu.go.kr/front/board/boardContentsView.do?menu_id=313&board_id=63&contents_id=35ab89499e41484480748eb302160865'
+    },
+    {
+      id: 2,
+      title: '한림대학교의료원 2027 새해맞이 건강습관 빙고 댓글 이벤트',
+      prize: '메가MGC커피 아이스 아메리카노 50명',
+      deadline: '2027-01-01',
+      url: 'https://www.instagram.com/p/DhFKxzuifkK/'
+    },
+    {
+      id: 3,
+      title: '국가교육위원회 학생·청소년 참여패널 모집 소문내기 이벤트',
+      prize: '네이버페이 포인트 1만원권 20명',
+      deadline: '2027-01-03',
+      url: 'https://www.instagram.com/p/DhMVmV9kuLp/'
+    },
+    {
+      id: 4,
+      title: '교육부 중앙취업지원센터 올해의 나에게 주는 상 이벤트',
+      prize: '파리바게뜨 부드러운 초코가나슈 케이크(조각) 20명',
+      deadline: '2027-01-04',
+      url: 'https://blog.naver.com/moe_centralwork/224525206160'
+    },
+    {
+      id: 5,
+      title: '대외경제정책연구원(KIEP) SNS 채널 만족도 조사',
+      prize: '배달의민족 1만원 상품권 50명',
+      deadline: '2027-01-04',
+      url: 'https://form.naver.com/response/KSBksrOBG4z'
+    },
+    {
+      id: 6,
+      title: 'IBK기업은행 일팔케이 지원 「오늘 뭐함 EP.6」 댓글 이벤트',
+      prize: '맥도날드 빅맥세트 모바일 쿠폰 5명',
+      deadline: '2027-01-05',
+      url: 'https://www.youtube.com/watch?v=dS6Qif1VMqI'
+    },
+    {
+      id: 7,
+      title: '광주인재평생교육진흥원 웹진 만족도 설문하고 배달의민족 상품권 받자',
+      prize: '배달의민족 5만원 10명 · 올리브영 1만원 10명 · 커피 200명',
+      deadline: '2027-01-05',
+      url: 'https://pf.kakao.com/_nxjTxej/posts'
+    },
+    {
+      id: 8,
+      title: '한국지질자원연구원(KIGAM) e-소식지·SNS 만족도 조사',
+      prize: '네이버페이 1만원권 30명',
+      deadline: '2027-01-07',
+      url: 'https://form.naver.com/response/FJ79E5yC8NY'
+    },
+    {
+      id: 9,
+      title: '고려사이버대학교 인공지능대학원 소개영상 시청 이벤트',
+      prize: '커피 쿠폰 50명',
+      deadline: '2027-01-08',
+      url: 'https://www.instagram.com/p/DhFBJq4AII4/'
+    },
+    {
+      id: 10,
+      title: '광명시 2027년 시민과의 대화 사전 설문조사',
+      prize: '커피 쿠폰 50명',
+      deadline: '2027-01-08',
+      deadlineTime: '18:00',
+      url: 'https://form.naver.com/response/j36IRASjSb'
+    },
+    {
+      id: 11,
+      title: '보건복지부 「금연구독 플러스(PLUS)」 캠페인',
+      prize: 'LG 스탠바이미 2 (1명) · CGV 2인 패키지 (10명) · GS25 모바일 상품권 (30명)',
+      deadline: '2027-01-08',
+      url: 'https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380703&mid=a10314000000'
+    },
+    {
+      id: 12,
+      title: '행정안전부 2026년 지방자치단체 혁신 우수사례 투표',
+      prize: '기계식 키보드 4명 · 치킨 교환권 50명 · 커피 교환권 400명',
+      deadline: '2027-01-10',
+      isNew: true,
+      url: 'https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=a7461c3cb5404153a79dc5da60a20b8b'
+    },
+    {
+      id: 13,
+      title: 'Sh수협보험 12월 이벤트',
+      prize: '투썸플레이스 상품권 1만원권 20명',
+      deadline: '2027-01-10',
+      url: 'https://blog.naver.com/suhyupnffc/224520152896'
+    },
+    {
+      id: 14,
+      title: '국립현대미술관 2026 나만의 전시 어워즈',
+      prize: '다이소 모바일 금액권 3천원권 100명',
+      deadline: '2027-01-10',
+      url: 'https://www.mmca.go.kr/artResearch/newsLetterInfo.do?nlId=202612110001503'
+    },
+    {
+      id: 15,
+      title: '사이버한국외국어대학교 X 중앙일보 「책 읽는 우리」 12월 추천 도서 이벤트',
+      prize: '12월 추천 도서 30명',
+      deadline: '2027-01-10',
+      url: 'https://www.cufs.ac.kr/bbs/view.do?bbsId=BBS000064&menuId=MENU000171&nttNo=42632'
+    },
+    {
+      id: 16,
+      title: '수원시립미술관 겨울방학 SNS 이벤트 「원픽 작품 고르고 선물 받자!」',
+      prize: '카페 음료 교환권 30명 · MI 파우치 50명 + 전시 무료 관람권 1인 2매',
+      deadline: '2027-01-10',
+      url: 'https://suma.suwon.go.kr/news/press_view.do?lang=ko&press_idx=687'
+    },
+    {
+      id: 17,
+      title: '도봉구 탄소공감마일리지 특별 이벤트 2차 신규 인증회원 추첨',
+      prize: '모바일 상품권 5,000원 상당 500명',
+      deadline: '2027-01-18',
+      url: 'https://welfare.dobong.go.kr/dobongBokji/bbs/BMSR00002/view.do?menuNo=200099&boardId=2286'
+    },
+    {
+      id: 18,
+      title: '한국농촌경제연구원 농업관측센터 농업전망 사전등록하고 GS25 상품권 받자',
+      prize: 'GS25 5천원 상품권 100명',
+      note: '1/21 잠실 현장 참석 필수',
+      deadline: '2027-01-20',
+      url: 'https://aglook.krei.re.kr/event/board/6'
+    },
+    {
+      id: 19,
+      title: '대덕구 2027년 평생학습관 강좌 수요조사',
+      prize: '모바일 기프티콘 100명',
+      deadline: '2027-01-29',
+      url: 'https://blog.naver.com/daedeokgu/224520290313'
+    },
+    {
+      id: 20,
+      title: '강동경희대학교병원 《FOR YOU+》 겨울호 빈칸 퀴즈',
+      prize: '커피 기프티콘 10명',
+      deadline: '2027-01-31',
+      deadlineTime: '23:30',
+      answer: '심근경색 · 관상동맥우회술 · 부정맥',
+      url: 'https://webzineforyou.com/contents/vol165/sub27.html'
+    }
+  ];
+
+  var cardsEl = document.getElementById('cards');
+  var activeCountEl = document.getElementById('active-count');
+  var emptyEl = document.getElementById('empty');
+
+  // 마감 시각을 한국시간(Asia/Seoul, UTC+9) 기준 epoch ms로 계산한다.
+  function deadlineEnd(ev) {
+    var time = ev.deadlineTime ? ev.deadlineTime + ':00' : '23:59:59';
+    return new Date(ev.deadline + 'T' + time + '+09:00').getTime();
+  }
+
+  function deadlineLabel(ev) {
+    var label = '~' + ev.deadline.slice(5, 7) + '/' + ev.deadline.slice(8, 10);
+    if (ev.deadlineTime) label += ' ' + ev.deadlineTime;
+    return label;
+  }
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+
+  function fillCard(main, ev) {
+    var top = el('div', 'card-top');
+    top.appendChild(el('span', 'title', ev.title));
+    if (ev.isNew) top.appendChild(el('span', 'badge', '신규'));
+    top.appendChild(el('span', 'deadline', ' · ' + deadlineLabel(ev)));
+    main.appendChild(top);
+    main.appendChild(el('p', 'prize', ev.prize));
+    if (ev.note) main.appendChild(el('p', 'note', ev.note));
+    if (ev.answer) main.appendChild(el('p', 'answer', '정답: ' + ev.answer));
+  }
+
+  function makeCard(ev) {
+    var li = el('li');
+    var a = el('a', 'card');
+    a.href = ev.url;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.setAttribute('aria-label', ev.title + ' · ' + ev.prize + ' (새 창으로 열림)');
+    var main = el('div', 'card-main');
+    fillCard(main, ev);
+    a.appendChild(main);
+    var arrow = el('span', 'arrow', '↗');
+    arrow.setAttribute('aria-hidden', 'true');
+    a.appendChild(arrow);
+    li.appendChild(a);
+    return li;
+  }
+
+  function render() {
+    var now = Date.now();
+    // 마감 지난 건과 링크가 없는 건은 아예 렌더링하지 않는다.
+    var active = EVENTS.filter(function (ev) {
+      return !!ev.url && now <= deadlineEnd(ev);
+    }).sort(function (a, b) {
+      return deadlineEnd(a) - deadlineEnd(b) || a.id - b.id;
+    });
+
+    cardsEl.textContent = '';
+    active.forEach(function (ev) { cardsEl.appendChild(makeCard(ev)); });
+    emptyEl.hidden = active.length > 0;
+    activeCountEl.textContent = String(active.length);
+  }
+
+  render();
+  // 마감 시각이 지나면 자동으로 숨겨지도록 1분마다 다시 그린다.
+  setInterval(render, 60 * 1000);
+})();
+</script>
+</body>
+</html>
